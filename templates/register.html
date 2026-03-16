@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>test register</h1>
+
+    <form action ="{% url 'register' %} " method="POST">
+
+        {% csrf_token %}
+    
+        <p>username</p>
+  
+        <input type="text" name="username" placeholder="username"> <br>
+        <p>email</p>
+
+        <input type="email" name="email" placeholder="email"> <br>
+        <p>password</p>
+
+        <input type="password" name="password" placeholder="password"> <br>
+        <p>password2 </p>
+        <input type="password" name="password2" placeholder="password2"> <br><br>
+
+        <input type="submit" value="SUBMIT">
+
+    </form>
+    
+</body>
+</html>
